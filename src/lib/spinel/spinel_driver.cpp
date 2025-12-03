@@ -335,7 +335,7 @@ exit:
     if (error != OT_ERROR_NONE)
     {
         mRxFrameBuffer.DiscardFrame();
-        LogWarn("Error handling spinel frame: %s", otThreadErrorToString(error));
+        // LogWarn("Error handling spinel frame: %s", otThreadErrorToString(error));
     }
 }
 

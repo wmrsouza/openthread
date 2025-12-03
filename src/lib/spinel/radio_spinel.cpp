@@ -1772,7 +1772,7 @@ otError RadioSpinel::Enable(otInstance *aInstance)
 exit:
     if (error != OT_ERROR_NONE)
     {
-        LogWarn("RadioSpinel enable: %s", otThreadErrorToString(error));
+        // LogWarn("RadioSpinel enable: %s", otThreadErrorToString(error));
         error = OT_ERROR_FAILED;
     }
 

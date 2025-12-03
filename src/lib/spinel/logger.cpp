@@ -59,7 +59,7 @@ void Logger::LogIfFail(const char *aText, otError aError)
 
     if (aError != OT_ERROR_NONE && aError != OT_ERROR_NO_ACK)
     {
-        LogWarn("%s: %s", aText, otThreadErrorToString(aError));
+        // LogWarn("%s: %s", aText, otThreadErrorToString(aError));
     }
 }
 
